@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pura Web — Desarrollo Web en Costa Rica</title>
+  <meta name="description" content="Diseño y desarrollo de sitios web profesionales para negocios en Costa Rica. Rápidos, optimizados para Google y pensados para convertir visitantes en clientes.">
+  <meta name="author" content="Pura Web">
+
+  <!-- Open Graph (para cuando compartas el link en WhatsApp/redes) -->
+  <meta property="og:title" content="Pura Web — Desarrollo Web en Costa Rica">
+  <meta property="og:description" content="Sitios web profesionales para negocios en Costa Rica. Rápidos, optimizados para Google y pensados para convertir visitantes en clientes.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CR">
+  <!-- <meta property="og:image" content="img/og-image.jpg"> -->
+  <!-- <meta property="og:url" content="https://tudominio.com"> -->
+
+  <!-- Favicon (agregá tu favicon después) -->
+  <!-- <link rel="icon" href="img/favicon.ico"> -->
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAV
+       ============================================ -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <!-- CAMBIAR: Poné tu marca/nombre acá -->
+      <a href="#" class="nav-logo">Pura<span>Web</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li>
+          <!-- CAMBIAR: Reemplazá 50612345678 con tu número real -->
+          <a href="https://wa.me/50612345678?text=Hola%20Edwin%2C%20me%20interesa%20una%20p%C3%A1gina%20web"
+             class="nav-cta" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Hablemos
+          </a>
+        </li>
+      </ul>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO
+       ============================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+
+      <!-- Contenido izquierdo -->
+      <div class="hero-content">
+        <div class="hero-tag">Desarrollo web en Costa Rica</div>
+
+        <h1 class="hero-title">
+          Tu negocio merece una web que <em>trabaje por vos</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          Diseño y desarrollo de sitios web profesionales para negocios en Costa Rica. 
+          Rápidos, optimizados para Google y pensados para convertir visitantes en clientes reales.
+        </p>
+
+        <div class="hero-actions">
+          <!-- CAMBIAR: Reemplazá 50612345678 con tu número real -->
+          <a href="https://wa.me/50612345678?text=Hola%20Edwin%2C%20me%20interesa%20una%20p%C3%A1gina%20web%20para%20mi%20negocio"
+             class="btn btn-primary" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Hablemos por WhatsApp
+          </a>
+          <a href="#portafolio" class="btn btn-secondary">
+            Ver proyectos
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 17l9.2-9.2M17 17V7H7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Código a medida</span>
+          </div>
+          <div class="stat">
+            <!-- CAMBIAR: Actualizá esta métrica cuando tengás datos reales -->
+            <span class="stat-number">&lt;2s</span>
+            <span class="stat-label">Tiempo de carga</span>
+          </div>
+          <div class="stat">
+            <!-- CAMBIAR: Poné tu precio real acá -->
+            <span class="stat-number">Desde $350</span>
+            <span class="stat-label">Tu página web</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visual derecho — Mockup de sitio web -->
+      <div class="hero-visual">
+        <div class="hero-mockup">
+          <div class="mockup-bar">
+            <div class="mockup-dot"></div>
+            <div class="mockup-dot"></div>
+            <div class="mockup-dot"></div>
+            <div class="mockup-url">tunegocio.com</div>
+          </div>
+          <div class="mockup-content">
+            <div class="mockup-header">
+              <div class="mockup-logo-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <span class="mockup-brand">Tu Negocio</span>
+              <div class="mockup-nav-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="mockup-hero-block">
+              <div class="mockup-text-line"></div>
+              <div class="mockup-text-line"></div>
+              <div class="mockup-text-line"></div>
+              <div class="mockup-btn-fake"></div>
+            </div>
+            <div class="mockup-cards">
+              <div class="mockup-card">
+                <div class="mockup-card-icon"></div>
+                <div class="mockup-card-line"></div>
+                <div class="mockup-card-line"></div>
+              </div>
+              <div class="mockup-card">
+                <div class="mockup-card-icon"></div>
+                <div class="mockup-card-line"></div>
+                <div class="mockup-card-line"></div>
+              </div>
+              <div class="mockup-card">
+                <div class="mockup-card-icon"></div>
+                <div class="mockup-card-line"></div>
+                <div class="mockup-card-line"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Badge flotante -->
+        <div class="hero-float-badge">
+          <div class="badge-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <div>
+            <div class="badge-text">Optimizado para Google</div>
+            <div class="badge-sub">SEO incluido en cada proyecto</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICIOS
+       ============================================ -->
+  <section class="services" id="servicios">
+    <div class="services-inner">
+
+      <!-- Encabezado de sección -->
+      <div class="section-header">
+        <span class="section-tag">Lo que hago</span>
+        <h2 class="section-title">Soluciones web que <em>generan resultados</em></h2>
+        <p class="section-subtitle">
+          Cada proyecto está pensado para atraer clientes, transmitir confianza 
+          y hacer crecer tu negocio. Sin plantillas genéricas — todo hecho a medida.
+        </p>
+      </div>
+
+      <!-- Grid de servicios -->
+      <div class="services-grid">
+
+        <!-- Servicio 1: Landing Page -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8"/>
+              <path d="M12 17v4"/>
+            </svg>
+          </div>
+          <div class="service-badge">Más popular</div>
+          <h3 class="service-name">Landing Page</h3>
+          <p class="service-desc">
+            Página de una sola vista diseñada para convertir visitantes en clientes. 
+            Ideal para promocionar un servicio, captar leads o lanzar un producto.
+          </p>
+          <ul class="service-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Diseño responsive
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Optimización SEO básica
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Botón de WhatsApp
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Entrega en 5-7 días
+            </li>
+          </ul>
+          <div class="service-price">
+            <span class="price-from">Desde</span>
+            <!-- CAMBIAR: Poné tu precio real -->
+            <span class="price-amount">$350</span>
+          </div>
+          <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20me%20interesa%20una%20landing%20page%20para%20mi%20negocio"
+             class="service-cta" target="_blank" rel="noopener">
+            Cotizar este servicio
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"/>
+              <path d="M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Servicio 2: Sitio Corporativo -->
+        <div class="service-card featured">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="service-badge">Recomendado</div>
+          <h3 class="service-name">Sitio Web Completo</h3>
+          <p class="service-desc">
+            Sitio multipágina profesional para establecer tu marca en internet. 
+            Incluye todas las secciones que tu negocio necesita para generar confianza.
+          </p>
+          <ul class="service-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              3 a 5 páginas
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              SEO avanzado + Google Analytics
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Formulario de contacto
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Integración con redes sociales
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Entrega en 10-15 días
+            </li>
+          </ul>
+          <div class="service-price">
+            <span class="price-from">Desde</span>
+            <!-- CAMBIAR: Poné tu precio real -->
+            <span class="price-amount">$700</span>
+          </div>
+          <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20me%20interesa%20un%20sitio%20web%20completo%20para%20mi%20negocio"
+             class="service-cta" target="_blank" rel="noopener">
+            Cotizar este servicio
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"/>
+              <path d="M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Servicio 3: Ecommerce -->
+        <div class="service-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/>
+            </svg>
+          </div>
+          <div class="service-badge">Premium</div>
+          <h3 class="service-name">Tienda Online</h3>
+          <p class="service-desc">
+            Vendé tus productos o servicios directamente desde tu sitio web. 
+            Con catálogo, carrito de compras y pasarela de pago integrada.
+          </p>
+          <ul class="service-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Catálogo de productos
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Carrito + pasarela de pago
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Panel de administración
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              SEO + WhatsApp Business
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Entrega en 15-25 días
+            </li>
+          </ul>
+          <div class="service-price">
+            <span class="price-from">Desde</span>
+            <!-- CAMBIAR: Poné tu precio real -->
+            <span class="price-amount">$1,200</span>
+          </div>
+          <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20me%20interesa%20una%20tienda%20online%20para%20mi%20negocio"
+             class="service-cta" target="_blank" rel="noopener">
+            Cotizar este servicio
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"/>
+              <path d="M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Nota al final -->
+      <p class="services-note">
+        ¿Tu proyecto no encaja en estos paquetes? No hay problema — 
+        <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20tengo%20un%20proyecto%20especial%20y%20quiero%20cotizar" target="_blank" rel="noopener">
+          escribime y lo armamos a tu medida.
+        </a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       PORTAFOLIO
+       ============================================ -->
+  <section class="portfolio" id="portafolio">
+    <div class="portfolio-inner">
+
+      <!-- Encabezado de sección -->
+      <div class="section-header">
+        <span class="section-tag">Mi trabajo</span>
+        <h2 class="section-title">Proyectos que <em>hablan por sí solos</em></h2>
+        <p class="section-subtitle">
+          Cada proyecto está construido con código limpio, diseño profesional 
+          y un objetivo claro: que el negocio del cliente crezca.
+        </p>
+      </div>
+
+      <!-- Grid de proyectos -->
+      <div class="portfolio-grid">
+
+        <!-- Proyecto 1: Restaurante -->
+        <div class="project-card">
+          <div class="project-image">
+            <!-- CAMBIAR: Reemplazá con un screenshot real de tu proyecto demo -->
+            <div class="project-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h18v18H3z"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+              <span>Screenshot del proyecto</span>
+            </div>
+            <div class="project-overlay">
+              <!-- CAMBIAR: Poné el link real de tu proyecto demo en GitHub Pages -->
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                Ver sitio en vivo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Landing Page</span>
+              <span class="project-tag">Restaurante</span>
+            </div>
+            <!-- CAMBIAR: Nombre del proyecto demo -->
+            <h3 class="project-name">Sabor Tico — Restaurante</h3>
+            <p class="project-desc">
+              Landing page para un restaurante de comida costarricense. 
+              Menú interactivo, galería de fotos, reservaciones por WhatsApp 
+              y optimización para búsquedas locales.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>SEO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 2: Clínica -->
+        <div class="project-card">
+          <div class="project-image">
+            <!-- CAMBIAR: Reemplazá con un screenshot real de tu proyecto demo -->
+            <div class="project-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h18v18H3z"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+              <span>Screenshot del proyecto</span>
+            </div>
+            <div class="project-overlay">
+              <!-- CAMBIAR: Poné el link real de tu proyecto demo en GitHub Pages -->
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                Ver sitio en vivo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Sitio Web</span>
+              <span class="project-tag">Salud</span>
+            </div>
+            <!-- CAMBIAR: Nombre del proyecto demo -->
+            <h3 class="project-name">Clínica Vida — Centro Dental</h3>
+            <p class="project-desc">
+              Sitio multipágina para una clínica dental. 
+              Secciones de servicios, equipo médico, testimonios de pacientes 
+              y sistema de citas por WhatsApp.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Responsive</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyecto 3: Tienda -->
+        <div class="project-card">
+          <div class="project-image">
+            <!-- CAMBIAR: Reemplazá con un screenshot real de tu proyecto demo -->
+            <div class="project-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3h18v18H3z"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+              <span>Screenshot del proyecto</span>
+            </div>
+            <div class="project-overlay">
+              <!-- CAMBIAR: Poné el link real de tu proyecto demo en GitHub Pages -->
+              <a href="#" class="project-link" target="_blank" rel="noopener">
+                Ver sitio en vivo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="project-tag">Ecommerce</span>
+              <span class="project-tag">Moda</span>
+            </div>
+            <!-- CAMBIAR: Nombre del proyecto demo -->
+            <h3 class="project-name">Raíces CR — Tienda de Ropa</h3>
+            <p class="project-desc">
+              Tienda online con catálogo de productos, carrito de compras, 
+              filtros por categoría y pedidos directos por WhatsApp 
+              con resumen automático del carrito.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Ecommerce</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SOBRE MÍ
+       ============================================ -->
+  <section class="about" id="sobre-mi">
+    <div class="about-inner">
+
+      <div class="about-layout">
+
+        <!-- Lado izquierdo: Foto -->
+        <div class="about-photo-wrapper">
+          <div class="about-photo">
+            <!-- CAMBIAR: Reemplazá con tu foto real -->
+            <!-- <img src="img/edwin.jpg" alt="Edwin — Desarrollador web detrás de Pura Web"> -->
+            <div class="photo-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+              <span>Tu foto acá</span>
+            </div>
+          </div>
+          <!-- Badge flotante sobre la foto -->
+          <div class="about-badge">
+            <div class="about-badge-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="about-badge-text">100% código propio</div>
+              <div class="about-badge-sub">Sin plantillas ni WordPress</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lado derecho: Contenido -->
+        <div class="about-content">
+          <span class="section-tag">Sobre mí</span>
+
+          <h2 class="about-title">
+            Soy Edwin, el desarrollador detrás de <em>Pura Web</em>
+          </h2>
+
+          <p class="about-text">
+            Soy desarrollador web freelance en Costa Rica. Creé Pura Web con una idea simple: 
+            que cada negocio tico tenga una página web profesional que realmente le traiga clientes, 
+            sin pagar de más y sin depender de plantillas genéricas.
+          </p>
+
+          <p class="about-text">
+            Trabajo directamente con vos — sin intermediarios, sin equipos enormes, sin burocracia. 
+            Me escribís por WhatsApp, platicamos sobre lo que necesitás, y yo me encargo de todo: 
+            diseño, desarrollo, SEO y que tu página cargue rápido.
+          </p>
+
+          <!-- Valores / diferenciadores -->
+          <div class="about-values">
+            <div class="about-value">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="value-title">Código a medida</h4>
+                <p class="value-desc">Cada línea de código la escribo yo. Tu sitio es único, rápido y 100% tuyo.</p>
+              </div>
+            </div>
+
+            <div class="about-value">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="value-title">Trato directo</h4>
+                <p class="value-desc">Hablás conmigo, no con un vendedor. Respuesta rápida y comunicación clara.</p>
+              </div>
+            </div>
+
+            <div class="about-value">
+              <div class="value-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M16 8l-8 8"/>
+                  <path d="M8.5 8H8v.5"/>
+                  <path d="M16 15.5v.5h-.5"/>
+                </svg>
+              </div>
+              <div>
+                <h4 class="value-title">Precios justos</h4>
+                <p class="value-desc">Sin cobros escondidos ni sorpresas. Sabés exactamente qué pagás y qué recibís.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Pura%20Web"
+             class="btn btn-primary about-cta" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Contame sobre tu proyecto
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       PROCESO
+       ============================================ -->
+  <section class="process" id="proceso">
+    <div class="process-inner">
+
+      <!-- Encabezado de sección -->
+      <div class="section-header">
+        <span class="section-tag">Cómo trabajo</span>
+        <h2 class="section-title">De la idea a tu web en <em>4 pasos</em></h2>
+        <p class="section-subtitle">
+          Sin complicaciones, sin sorpresas. Un proceso simple y transparente 
+          para que sepás exactamente qué esperar en cada momento.
+        </p>
+      </div>
+
+      <!-- Timeline de pasos -->
+      <div class="process-timeline">
+
+        <!-- Paso 1 -->
+        <div class="process-step">
+          <div class="step-number-wrapper">
+            <div class="step-number">1</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Conversación</h3>
+            <p class="step-desc">
+              Me escribís por WhatsApp o llená el formulario. Platicamos sobre tu negocio, 
+              qué necesitás y qué resultados esperás. Te doy una cotización clara el mismo día.
+            </p>
+            <div class="step-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="14" height="14"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Respuesta en menos de 24 horas
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 2 -->
+        <div class="process-step">
+          <div class="step-number-wrapper">
+            <div class="step-number">2</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Diseño</h3>
+            <p class="step-desc">
+              Creo un diseño personalizado para tu sitio. Te lo muestro para que lo revisés 
+              y hagamos los ajustes que necesités antes de escribir una sola línea de código.
+            </p>
+            <div class="step-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg>
+              Revisiones incluidas sin costo extra
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 3 -->
+        <div class="process-step">
+          <div class="step-number-wrapper">
+            <div class="step-number">3</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Desarrollo</h3>
+            <p class="step-desc">
+              Construyo tu sitio con código limpio, optimizado para velocidad y para Google. 
+              Te mantengo al tanto del avance para que nunca estés en la oscuridad.
+            </p>
+            <div class="step-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="14" height="14"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Código optimizado para SEO y velocidad
+            </div>
+          </div>
+        </div>
+
+        <!-- Paso 4 -->
+        <div class="process-step">
+          <div class="step-number-wrapper">
+            <div class="step-number">4</div>
+          </div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Entrega y lanzamiento</h3>
+            <p class="step-desc">
+              Publicamos tu sitio, configuramos tu dominio y te explico cómo funciona todo.
+              Tu página queda lista para recibir clientes desde el día uno.
+            </p>
+            <div class="step-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" width="14" height="14"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Soporte post-lanzamiento incluido
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       CONTACTO
+       ============================================ -->
+  <section class="contact" id="contacto">
+    <div class="contact-inner">
+
+      <div class="contact-layout">
+
+        <!-- Lado izquierdo: Info -->
+        <div class="contact-info">
+          <span class="section-tag">Empecemos</span>
+          <h2 class="contact-title">
+            ¿Listo para tener la web que tu negocio <em>necesita</em>?
+          </h2>
+          <p class="contact-text">
+            Escribime y contame sobre tu proyecto. Te respondo el mismo día 
+            con una cotización clara y sin compromiso.
+          </p>
+
+          <!-- Datos de contacto -->
+          <div class="contact-methods">
+
+            <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20me%20interesa%20una%20p%C3%A1gina%20web%20para%20mi%20negocio"
+               class="contact-method" target="_blank" rel="noopener">
+              <div class="contact-method-icon wa">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-method-label">WhatsApp</div>
+                <div class="contact-method-value">+506 6299 2904</div>
+              </div>
+              <svg class="contact-method-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/><path d="M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+
+            <a href="mailto:edwin@puraweb.cr" class="contact-method">
+              <div class="contact-method-icon email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="M22 4l-10 8L2 4"/>
+                </svg>
+              </div>
+              <div>
+                <!-- CAMBIAR: Poné tu email real -->
+                <div class="contact-method-label">Email</div>
+                <div class="contact-method-value">edwin@puraweb.cr</div>
+              </div>
+              <svg class="contact-method-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"/><path d="M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+
+            <div class="contact-method no-link">
+              <div class="contact-method-icon location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-method-label">Ubicación</div>
+                <div class="contact-method-value">Curridabat, San José, Costa Rica</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Lado derecho: Formulario -->
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contact-form">
+            <h3 class="form-title">Enviame un mensaje</h3>
+
+            <div class="form-group">
+              <label for="name">Tu nombre</label>
+              <input type="text" id="name" name="name" placeholder="Ej: María López" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Tu email</label>
+              <input type="email" id="email" name="email" placeholder="Ej: maria@minegocio.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="service">¿Qué servicio te interesa?</label>
+              <select id="service" name="service">
+                <option value="" disabled selected>Seleccioná una opción</option>
+                <option value="landing">Landing Page — desde $350</option>
+                <option value="sitio">Sitio Web Completo — desde $700</option>
+                <option value="tienda">Tienda Online — desde $1,200</option>
+                <option value="otro">Otro / No estoy seguro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Contame sobre tu proyecto</label>
+              <textarea id="message" name="message" rows="4" placeholder="Ej: Tengo un restaurante y necesito una página web para mostrar el menú y recibir reservaciones..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">
+              Enviar mensaje
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+
+            <p class="form-note">
+              También podés escribirme directo por 
+              <a href="https://wa.me/50662992904?text=Hola%20Edwin%2C%20me%20interesa%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">WhatsApp</a> 
+              si preferís una respuesta más rápida.
+            </p>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#inicio" class="footer-logo">Pura<span>Web</span></a>
+          <p class="footer-tagline">
+            Desarrollo web profesional para negocios en Costa Rica. 
+            Código a medida, trato directo, resultados reales.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#portafolio">Portafolio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Servicios</h4>
+          <ul class="footer-links">
+            <li><a href="#servicios">Landing Page</a></li>
+            <li><a href="#servicios">Sitio Web Completo</a></li>
+            <li><a href="#servicios">Tienda Online</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Contacto</h4>
+          <ul class="footer-links">
+            <li>
+              <a href="https://wa.me/50662992904" target="_blank" rel="noopener">
+                WhatsApp
+              </a>
+            </li>
+            <!-- CAMBIAR: Poné tu email real -->
+            <li><a href="mailto:edwin@puraweb.cr">Email</a></li>
+            <!-- CAMBIAR: Poné tus redes sociales reales -->
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Pura Web — Edwin. Curridabat, San José, Costa Rica.</p>
+        <p class="footer-made">Hecho con código limpio y mucho café.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/50662992904?text=Hola%2C%20me%20interesa%20una%20p%C3%A1gina%20web"
+     class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
